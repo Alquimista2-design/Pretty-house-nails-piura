@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Manrope", sans-serif;
+  
+  --color-background: #F8F4F1;
+  --color-cream: #FCFAF8;
+  --color-blush: #E9D2D2;
+  --color-dusty-rose: #C99FA3;
+  --color-rose-deep: #9D6870;
+  --color-espresso: #302628;
+  --color-gold: #C7A77A;
+  --color-muted-text: #796B6B;
+}
+
+/* Custom Base Styles for premium smooth-scrolling and aesthetic feel */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-background);
+    color: var(--color-espresso);
+    -webkit-font-smoothing: antialiased;
+  }
+  
+  body {
+    overflow-x: hidden;
+  }
+
+  /* Custom selection highlight color */
+  ::selection {
+    background-color: var(--color-blush);
+    color: var(--color-espresso);
+  }
+}
+
+/* Elegant editorial details */
+.serif-italic {
+  font-family: var(--font-serif);
+  font-style: italic;
+}
+
+/* Subtle line scroll reveal helper */
+.scroll-reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.scroll-reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}

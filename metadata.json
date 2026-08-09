@@ -1,0 +1,6 @@
+{
+  "name": "Pretty House Nails",
+  "description": "Página web premium, elegante y moderna para Pretty House Nails en Piura, Perú. Especialistas en manicure, pedicure y esmaltado de gel de larga duración.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
